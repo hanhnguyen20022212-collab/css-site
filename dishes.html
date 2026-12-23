@@ -12,6 +12,7 @@
 <meta name="description" content="Популярные блюда Вьетнама: фо, нэм куон, бань ми и бун ча с фотографиями и описанием.">
     
 <link rel="icon" href="https://oletol.github.io/HTML_Course/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
   
 </head>
   
@@ -19,18 +20,14 @@
     
 <header>
       
-<a href="#content">Перейти к основному содержанию</a>
-      
-<p style="color: #1A40E7;"><strong>Вьетнамская кухня</strong></p>
-      
-<nav aria-label="Страницы сайта">
-        
-<ul>
+<a class="visually-hidden" href="#content">Перейти к основному содержанию</a>      
+<p class="site-name">Вьетнамская кухня</p>      
+<nav class="menu" aria-label="Страницы сайта">        
+<ul class="menu__list">
           
-<li><a href=".">Главная</a></li>
+<li class="menu__item"><a class="menu__link" href="./">Главная</a></li>
           
-<li><a href="dishes.html" aria-current="page">Блюда и меню</a></li>
-        
+<li class="menu__item"><a class="menu__link menu__link--current" href="dishes.html" aria-current="page">Блюда и меню</a></li>        
 </ul>
       
 </nav>
@@ -41,7 +38,8 @@
       
 <h1>Популярные блюда Вьетнама</h1>
       
-<section>
+<div class="dishes">
+<section class="dish">
         
 <h2>Фо</h2>
         
@@ -51,7 +49,7 @@
       
 </section>
       
-<section>
+<section class="dish">
         
 <h2>Нэм куон</h2>
         
@@ -61,7 +59,7 @@
       
 </section>
       
-<section>
+<section class="dish">
         
 <h2>Бань ми</h2>
         
@@ -71,7 +69,7 @@
       
 </section>
       
-<section>
+<section class="dish">
         
 <h2>Бун ча</h2>
         
@@ -80,6 +78,7 @@
 <p>Жареная свинина в кисло-сладком соусе с рисовой лапшой.</p>
       
 </section>
+</div>
     
 </main>
     
